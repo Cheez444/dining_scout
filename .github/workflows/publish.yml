@@ -10,6 +10,10 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: dining-scout-publish
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -34,10 +38,11 @@ jobs:
 
           git add menus.json report.md index.html
 
-          git diff --staged --quiet || \
-          git commit -m "Update dining menus"
+          git diff --staged --quiet || git commit -m "Update dining menus"
 
-          git push
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
 
       - uses: actions/upload-pages-artifact@v3
         with:
