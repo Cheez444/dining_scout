@@ -148,17 +148,10 @@ def generate_report(menus):
 
 
 def generate_html(menus):
-
     generated = dt.datetime.now(TZ)
 
     timestamp = generated.strftime(
         "%Y-%m-%d %H:%M:%S %Z"
-    )
-
-    machine_json = json.dumps(
-        menus,
-        indent=2,
-        ensure_ascii=False,
     )
 
     body = []
@@ -207,7 +200,6 @@ def generate_html(menus):
         meals = menu.get("Meals", [])
 
         if not meals:
-
             body.append(
                 "<p>No meals available.</p>"
             )
@@ -238,7 +230,6 @@ def generate_html(menus):
                 end = ""
 
             if start and end:
-
                 body.append(
                     f"<p>"
                     f"Hours: "
@@ -252,7 +243,6 @@ def generate_html(menus):
             )
 
             if not stations:
-
                 body.append(
                     "<p>No stations listed.</p>"
                 )
@@ -264,6 +254,11 @@ def generate_html(menus):
                     "Unnamed Station",
                 )
 
+                items = station.get(
+                    "Items",
+                    []
+                )
+
                 body.append(
                     f"<section "
                     f"data-station='{esc(station_name)}'>"
@@ -273,12 +268,26 @@ def generate_html(menus):
                     f"<h4>{esc(station_name)}</h4>"
                 )
 
-                items = station.get(
-                    "Items",
-                    []
-                )
-
                 if items:
+
+                    item_names = []
+
+                    for item in items:
+                        item_name = item.get(
+                            "Name",
+                            ""
+                        )
+
+                        if item_name:
+                            item_names.append(
+                                item_name
+                            )
+
+                    body.append(
+                        "<p><strong>Menu Items:</strong> "
+                        f"{esc(', '.join(item_names))}"
+                        "</p>"
+                    )
 
                     body.append("<ul>")
 
@@ -306,7 +315,6 @@ def generate_html(menus):
                     body.append("</ul>")
 
                 else:
-
                     body.append(
                         "<p>No items listed.</p>"
                     )
@@ -322,29 +330,6 @@ def generate_html(menus):
         body.append(
             "</article><hr>"
         )
-
-    body.append(
-        "<section id='machine-readable-data'>"
-    )
-
-    body.append(
-        "<h2>Machine Readable Menu Data</h2>"
-    )
-
-    body.append(
-        "<p>"
-        "The JSON below contains the complete menu "
-        "dataset used to generate this page."
-        "</p>"
-    )
-
-    body.append(
-        "<pre>"
-        f"{esc(machine_json)}"
-        "</pre>"
-    )
-
-    body.append("</section>")
 
     body.append("</main>")
 
@@ -377,16 +362,24 @@ article {{
     margin-bottom: 2rem;
 }}
 
-pre {{
-    white-space: pre-wrap;
-    overflow-wrap: break-word;
-    border: 1px solid #ddd;
-    padding: 1rem;
-    background: #f8f8f8;
+ul {{
+    margin-bottom: 1rem;
 }}
 
 time {{
     font-weight: 500;
+}}
+
+h2 {{
+    margin-top: 2rem;
+}}
+
+h3 {{
+    margin-top: 1rem;
+}}
+
+h4 {{
+    margin-top: 0.75rem;
 }}
 </style>
 </head>
