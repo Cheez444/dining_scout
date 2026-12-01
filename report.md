@@ -1,6 +1,6 @@
 # Purdue Dining Report
 
-Generated: 2026-11-30 20:33:11 EST
+Generated: 2026-11-30 20:42:28 EST
 
 ## Earhart
 
@@ -273,14 +273,15 @@ Generated: 2026-11-30 20:33:11 EST
 - Baked Beans (Vegetarian)
 - Corn (Vegetarian)
 - BBQ Tofu (Vegetarian)
+- Chicken Strips
 
 #### Potāto, Potäto
-- Ancho Chile Steak
 - Whipped Butter (Vegetarian)
 - Roasted Butternut Cassoulet (Vegetarian)
 - Wild Rice Pilaf with Sundried Tomatoes (Vegetarian)
 - Dinner Rolls
 - Green Beans
+- Ancho Chile Pork Loin
 
 #### International Market
 - Chinese Spicy Pork with Rice Noodles
@@ -841,5 +842,5 @@ Generated: 2026-11-30 20:33:11 EST
 
 # Summary
 
-Total items: 557
+Total items: 558
 Vegetarian items: 419

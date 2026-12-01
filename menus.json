@@ -10156,6 +10156,12 @@
                     "Value": false
                   }
                 ]
+              },
+              {
+                "ID": "0072e1a6-c5d6-4c25-b11a-f9e3bcb2ed37",
+                "Name": "Chicken Strips",
+                "IsVegetarian": false,
+                "NutritionReady": false
               }
             ],
             "IconUrl": null,
@@ -10166,66 +10172,6 @@
           {
             "Name": "Potāto, Potäto",
             "Items": [
-              {
-                "ID": "5b92f2bf-4f94-4dc5-bf62-8e2175b61c23",
-                "Name": "Ancho Chile Steak",
-                "IsVegetarian": false,
-                "NutritionReady": true,
-                "Allergens": [
-                  {
-                    "Name": "Coconut",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Eggs",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Fish",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Gluten",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Milk",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Peanuts",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Sesame",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Shellfish",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Soy",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Tree Nuts",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Vegetarian",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Vegan",
-                    "Value": false
-                  },
-                  {
-                    "Name": "Wheat",
-                    "Value": false
-                  }
-                ]
-              },
               {
                 "ID": "d2610609-333a-4b5f-9080-dbc40805991a",
                 "Name": "Whipped Butter",
@@ -10415,6 +10361,12 @@
               {
                 "ID": "8bb3efd7-a348-469d-af8c-5f32a9c7a827",
                 "Name": "Green Beans",
+                "IsVegetarian": false,
+                "NutritionReady": false
+              },
+              {
+                "ID": "f083753b-e29b-42e1-acd4-4ab9e263457a",
+                "Name": "Ancho Chile Pork Loin",
                 "IsVegetarian": false,
                 "NutritionReady": false
               }
