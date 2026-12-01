@@ -148,84 +148,245 @@ def generate_report(menus):
 
 
 def generate_html(menus):
-    generated = dt.datetime.now(TZ).strftime(
+
+    generated = dt.datetime.now(TZ)
+
+    timestamp = generated.strftime(
         "%Y-%m-%d %H:%M:%S %Z"
     )
 
+    machine_json = json.dumps(
+        menus,
+        indent=2,
+        ensure_ascii=False,
+    )
+
     body = []
+
+    body.append("<main>")
 
     body.append(
         "<h1>Purdue Residential Dining Menus</h1>"
     )
 
     body.append(
-        f"<p>Last Updated: {esc(generated)}</p>"
+        f"<p>"
+        f"<strong>Last Updated:</strong> "
+        f"<time datetime='{generated.isoformat()}'>"
+        f"{esc(timestamp)}"
+        f"</time>"
+        f"</p>"
     )
 
-    for location, menu in menus.items():
+    body.append(
+        "<p>"
+        "Source: Purdue University Housing and Food Services"
+        "</p>"
+    )
+
+    for location_name, menu in sorted(
+        menus.items()
+    ):
 
         body.append(
-            f"<section><h2>{esc(location)}</h2>"
+            f"<article "
+            f"data-location='{esc(location_name)}'>"
         )
 
         body.append(
-            f"<p><strong>Date:</strong> {esc(menu['Date'])}</p>"
+            f"<h2>{esc(location_name)}</h2>"
         )
 
-        for meal in menu.get(
-            "Meals",
-            []
-        ):
+        body.append(
+            f"<p>"
+            f"<strong>Date:</strong> "
+            f"<time>{esc(menu['Date'])}</time>"
+            f"</p>"
+        )
+
+        meals = menu.get("Meals", [])
+
+        if not meals:
 
             body.append(
-                f"<h3>{esc(meal['Name'])}</h3>"
+                "<p>No meals available.</p>"
             )
 
-            for station in meal.get(
-                "Stations",
-                []
-            ):
+        for meal in meals:
+
+            meal_name = meal.get(
+                "Name",
+                "Unknown Meal",
+            )
+
+            body.append(
+                f"<section "
+                f"data-meal='{esc(meal_name)}'>"
+            )
+
+            body.append(
+                f"<h3>{esc(meal_name)}</h3>"
+            )
+
+            hours = meal.get("Hours")
+
+            if isinstance(hours, dict):
+                start = hours.get("StartTime", "")
+                end = hours.get("EndTime", "")
+            else:
+                start = ""
+                end = ""
+
+            if start and end:
 
                 body.append(
-                    f"<h4>{esc(station['Name'])}</h4>"
+                    f"<p>"
+                    f"Hours: "
+                    f"{esc(start)} - {esc(end)}"
+                    f"</p>"
                 )
 
-                body.append("<ul>")
+            stations = meal.get(
+                "Stations",
+                []
+            )
 
-                for item in station.get(
+            if not stations:
+
+                body.append(
+                    "<p>No stations listed.</p>"
+                )
+
+            for station in stations:
+
+                station_name = station.get(
+                    "Name",
+                    "Unnamed Station",
+                )
+
+                body.append(
+                    f"<section "
+                    f"data-station='{esc(station_name)}'>"
+                )
+
+                body.append(
+                    f"<h4>{esc(station_name)}</h4>"
+                )
+
+                items = station.get(
                     "Items",
                     []
-                ):
+                )
 
-                    veggie = (
-                        " 🌱"
-                        if item.get(
-                            "IsVegetarian"
+                if items:
+
+                    body.append("<ul>")
+
+                    for item in items:
+
+                        item_name = item.get(
+                            "Name",
+                            ""
                         )
-                        else ""
-                    )
+
+                        vegetarian = item.get(
+                            "IsVegetarian",
+                            False,
+                        )
+
+                        body.append(
+                            "<li "
+                            f"data-item='{esc(item_name)}' "
+                            f"data-vegetarian='{str(vegetarian).lower()}'>"
+                            f"{esc(item_name)}"
+                            f"{' 🌱' if vegetarian else ''}"
+                            "</li>"
+                        )
+
+                    body.append("</ul>")
+
+                else:
 
                     body.append(
-                        f"<li>{esc(item['Name'])}{veggie}</li>"
+                        "<p>No items listed.</p>"
                     )
 
-                body.append("</ul>")
+                body.append(
+                    "</section>"
+                )
 
-        body.append("</section><hr>")
+            body.append(
+                "</section>"
+            )
+
+        body.append(
+            "</article><hr>"
+        )
+
+    body.append(
+        "<section id='machine-readable-data'>"
+    )
+
+    body.append(
+        "<h2>Machine Readable Menu Data</h2>"
+    )
+
+    body.append(
+        "<p>"
+        "The JSON below contains the complete menu "
+        "dataset used to generate this page."
+        "</p>"
+    )
+
+    body.append(
+        "<pre>"
+        f"{esc(machine_json)}"
+        "</pre>"
+    )
+
+    body.append("</section>")
+
+    body.append("</main>")
 
     return f"""<!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Purdue Dining Menus</title>
 <meta name="viewport"
-      content="width=device-width,initial-scale=1">
+      content="width=device-width, initial-scale=1">
+
+<title>Purdue Residential Dining Menus</title>
+
+<meta name="generator"
+      content="Purdue Dining Agent">
+
 <style>
 body {{
-    max-width: 1200px;
-    margin: auto;
-    padding: 1rem;
     font-family: system-ui, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    line-height: 1.5;
+}}
+
+main {{
+    width: 100%;
+}}
+
+article {{
+    margin-bottom: 2rem;
+}}
+
+pre {{
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    background: #f8f8f8;
+}}
+
+time {{
+    font-weight: 500;
 }}
 </style>
 </head>

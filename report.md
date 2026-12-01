@@ -1,6 +1,6 @@
 # Purdue Dining Report
 
-Generated: 2026-11-30 20:12:20 EST
+Generated: 2026-11-30 20:33:11 EST
 
 ## Earhart
 
@@ -465,6 +465,7 @@ Generated: 2026-11-30 20:12:20 EST
 - Roasted Garlic Herb Fingerling Potatoes (Vegetarian)
 - Allergy Free Mixed Fruit Crisp (Vegetarian)
 - Diced Carrots 
+- Austin Blues Pulled Pork
 
 #### Clickbait
 - Rotini (Vegetarian)
@@ -840,5 +841,5 @@ Generated: 2026-11-30 20:12:20 EST
 
 # Summary
 
-Total items: 556
+Total items: 557
 Vegetarian items: 419
