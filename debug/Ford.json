@@ -1,0 +1,6320 @@
+{
+  "Location": "Ford",
+  "Date": "11/30/2026",
+  "IsPublished": true,
+  "Notes": "A dining court supervisor can provide allergen information for menu offerings not posted in the app.",
+  "Meals": [
+    {
+      "ID": "4f089022-a518-40fc-986f-2bb70855ab10",
+      "Name": "Breakfast",
+      "Order": 0,
+      "Status": "Open",
+      "Type": "Breakfast",
+      "Hours": {
+        "StartTime": "07:00:00",
+        "EndTime": "10:00:00"
+      },
+      "Notes": null,
+      "Stations": [
+        {
+          "Name": "BoilerQ",
+          "Items": [
+            {
+              "ID": "6c883ba0-e283-4086-ab01-e181a6615435",
+              "Name": "Scrambled Eggs",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+              "Name": "Hard Cooked Eggs",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "c267acd4-8edd-4c93-8474-e7e32cbb8f55",
+              "Name": "Fried Potatoes",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "49589c3c-4068-4057-af54-f771d2ffab56",
+              "Name": "Bacon",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "ce7afeb2-773d-4c70-b1f1-2413d383399e",
+              "Name": "Biscuits",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c",
+              "Name": "English Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "ae4e7baf-d53e-49f9-8ea3-b0fe156b02be",
+              "Name": "Maple Belgian Waffle",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "00737b3c-e110-41d6-a265-485bd340d5af",
+              "Name": "American Cheese",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Salami and Swiss",
+          "Items": [
+            {
+              "ID": "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+              "Name": "Bread and Condiments",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "4c80adff-aa1d-4b6d-a02b-b8014789affa",
+              "Name": "Oatmeal and Pancake Toppers",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+              "Name": "Pancakes",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "42965e57-f502-400f-875a-5bfed6fe3195",
+              "Name": "Mandarin Oranges",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa",
+              "Name": "Oatmeal",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "c1c2f3b0-00ec-49ce-9701-a11ba878083f",
+              "Name": "Mixed berries",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Sugar Hill",
+          "Items": [
+            {
+              "ID": "a973a88f-d911-4afc-adfe-ed70babd42b3",
+              "Name": "Assorted Scones",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "81dce6f8-80fc-4a5d-9050-a6b68d1fe16f",
+              "Name": "Vanilla Glaze",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "By Request",
+          "Items": [
+            {
+              "ID": "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+              "Name": "GF White Bread",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "8a887719-a700-41fe-af71-88b38c6dc70c",
+              "Name": "Udi's Plain GF Bagel",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "6b7a1b33-2117-459b-a115-cf49b2882c99",
+              "Name": "GF Double Chocolate Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "376f78d1-56ce-44ce-963a-c6710560c654",
+              "Name": "GF Blueberry Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        }
+      ]
+    },
+    {
+      "ID": "db79118f-55e6-4eaa-bc50-2f9fe0a3406c",
+      "Name": "Lunch",
+      "Order": 1,
+      "Status": "Open",
+      "Type": "Lunch",
+      "Hours": {
+        "StartTime": "11:00:00",
+        "EndTime": "14:00:00"
+      },
+      "Notes": null,
+      "Stations": [
+        {
+          "Name": "BoilerQ",
+          "Items": [
+            {
+              "ID": "88e0ef1a-85a6-443c-8f9b-98790a19809e",
+              "Name": "Mini Corn Dogs",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+              "Name": "Breaded Onion Rings",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "89d780a7-32dc-4068-9741-e4c8cb0ec1c7",
+              "Name": "Zesty Sauce",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "03f47927-d371-48c3-b10a-61b65ed0e393",
+              "Name": "BBQ Tofu",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "c7ce16ab-523c-425d-969a-c20a9698144a",
+              "Name": "Corn",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "69015f24-d8d9-4514-9592-b09918ec3ecc",
+              "Name": "Baked Beans",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Potāto, Potäto",
+          "Items": [
+            {
+              "ID": "5dcf50a4-cac2-4969-8ea9-5a4a079be685",
+              "Name": "Baked Potato",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "d2610609-333a-4b5f-9080-dbc40805991a",
+              "Name": "Whipped Butter",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
+              "Name": "Cheese Sauce",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "8c53e1d4-0d10-401c-b7db-9e77c4996142",
+              "Name": "Bacon Bits",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "51d35e36-73a4-44ac-94f9-50de3214a17a",
+              "Name": "Fresh Broccoli Florets",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "68372ca7-bb72-489f-98f6-f4bcf6a9f294",
+              "Name": "Shredded Cheddar Cheese",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "43f440fb-cb78-450a-b7f0-6e6b8ca318d1",
+              "Name": "Diced Tomatoes",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "233d82b6-7691-4ee9-823b-4e58bb02731b",
+              "Name": "Sour Cream",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "bcdae061-3f7f-47c6-9483-b29bf4ef0379",
+              "Name": "Chopped Green Onions",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "c66beb09-33eb-44bc-8029-09a99b04ae9f",
+              "Name": "Baked Sweet Potato",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "ff0b5fe2-f41a-4c3f-87f7-6cc9469523c9",
+              "Name": "Cinnamon Honey Butter",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "1d85668e-e50b-4adc-9f67-3674c6c57c6c",
+              "Name": "Roasted Chickpeas",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "International Market",
+          "Items": [
+            {
+              "ID": "fd170f36-7617-4972-a5d3-5811ee49ea2d",
+              "Name": "Chinese Spicy Pork with Rice Noodles",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "f14ccb25-4c92-4d7e-9697-dd4b868067ab",
+              "Name": "Green Bean Stir Fry",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+              "Name": "Mini Spring Rolls",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": true
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "cb2eba43-01b6-4e1a-970d-4627ffe31591",
+              "Name": "International Sauces",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Parmesan Tomato",
+          "Items": [
+            {
+              "ID": "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+              "Name": "Pizza Toppers",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "ab0a3d1b-5c01-495e-a85f-4c8ae8deaa32",
+              "Name": "Supreme Pizza",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "467e0be0-e979-4952-8fa6-4ecac9cfc332",
+              "Name": "Cinnamon Sticks",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "5681c96b-68da-48f5-a88d-d9e534a5a404",
+              "Name": "Cheese Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Salami and Swiss",
+          "Items": [
+            {
+              "ID": "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+              "Name": "Deli Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "20f52c6f-9bca-4b33-b2ce-ff91bacee9a0",
+              "Name": "Sausage & Queso Dip",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "538f6f1b-e266-42da-bb57-4e96da5d6353",
+              "Name": "Tortilla Chips",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "42965e57-f502-400f-875a-5bfed6fe3195",
+              "Name": "Mandarin Oranges",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "0c65ef86-1674-4e5c-b262-7da962c9f406",
+              "Name": "Kettle Potato Chips",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "dc3bc941-6b94-4dda-a786-a0e91e76ace5",
+              "Name": "Peaches",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Sugar Hill",
+          "Items": [
+            {
+              "ID": "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+              "Name": "Sundae Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "e6f64b96-5602-4649-a2ac-6ee0165afd4f",
+              "Name": "Sugar Cookie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "c1fd7e66-d0b8-4c27-aaa8-178d811717fe",
+              "Name": "Cream Cheese Mixture for Fruit Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "1932ea90-fa2c-4793-84ce-278e92023a56",
+              "Name": "Pineapple Tidbits",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "42965e57-f502-400f-875a-5bfed6fe3195",
+              "Name": "Mandarin Oranges",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "01207df4-9021-4764-a9da-ff8f73da1f9a",
+              "Name": "Frosted Brownie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "107a855e-962b-4c1a-b57e-3afdbd8b361e",
+              "Name": "Lemon Bundt Cake",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Simple Servings",
+          "Items": [
+            {
+              "ID": "5dcf50a4-cac2-4969-8ea9-5a4a079be685",
+              "Name": "Baked Potato",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "51d35e36-73a4-44ac-94f9-50de3214a17a",
+              "Name": "Fresh Broccoli Florets",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "1d85668e-e50b-4adc-9f67-3674c6c57c6c",
+              "Name": "Roasted Chickpeas",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Salads",
+          "Items": [
+            {
+              "ID": "6f395b9f-820c-430d-920f-8bb004905080",
+              "Name": "Salad Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "a158d17e-1ab9-4f65-ba3e-c191f2f86c7b",
+              "Name": "Baked Potato Salad",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "By Request",
+          "Items": [
+            {
+              "ID": "94f931a2-9812-452f-8843-d179e66190e4",
+              "Name": "Vegetarian Burger",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+              "Name": "GF White Bread",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "72449982-e58b-4d1f-a472-511a0ac6865a",
+              "Name": "GF Hamburger Bun",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "807ce933-8003-419a-b5c3-b7eef59b45a5",
+              "Name": "Vegan Shredded Mozzarella Cheese",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": true
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "4b533d25-da25-48d6-8053-1803c83b47a8",
+              "Name": "GF Cauliflower Crust Cheese Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "6b7a1b33-2117-459b-a115-cf49b2882c99",
+              "Name": "GF Double Chocolate Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "376f78d1-56ce-44ce-963a-c6710560c654",
+              "Name": "GF Blueberry Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+              "Name": "Italian Ice",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+              "Name": "Homefree Chocolate Chip Brownie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "15ca873d-ce96-40af-ae25-547aec74789b",
+              "Name": "Homefree Chocolate Chip Cookie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        }
+      ]
+    },
+    {
+      "ID": "a8c5b313-2ea0-461a-98ec-d89a6f74528b",
+      "Name": "Dinner",
+      "Order": 2,
+      "Status": "Open",
+      "Type": "Dinner",
+      "Hours": {
+        "StartTime": "17:00:00",
+        "EndTime": "21:00:00"
+      },
+      "Notes": null,
+      "Stations": [
+        {
+          "Name": "BoilerQ",
+          "Items": [
+            {
+              "ID": "88e0ef1a-85a6-443c-8f9b-98790a19809e",
+              "Name": "Mini Corn Dogs",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "5befb4c1-9fe2-4d58-aead-4721a7df022b",
+              "Name": "Thin Cut Fries",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "69015f24-d8d9-4514-9592-b09918ec3ecc",
+              "Name": "Baked Beans",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "c7ce16ab-523c-425d-969a-c20a9698144a",
+              "Name": "Corn",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "03f47927-d371-48c3-b10a-61b65ed0e393",
+              "Name": "BBQ Tofu",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Potāto, Potäto",
+          "Items": [
+            {
+              "ID": "5b92f2bf-4f94-4dc5-bf62-8e2175b61c23",
+              "Name": "Ancho Chile Steak",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "d2610609-333a-4b5f-9080-dbc40805991a",
+              "Name": "Whipped Butter",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "ede229ff-5348-4da9-b1b5-977d068c9e8c",
+              "Name": "Roasted Butternut Cassoulet",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "f8685d0e-b313-4152-903e-23b3da170231",
+              "Name": "Wild Rice Pilaf with Sundried Tomatoes",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": true
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "328be8ae-368a-4f4b-a04e-bc80f0126549",
+              "Name": "Dinner Rolls",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "8bb3efd7-a348-469d-af8c-5f32a9c7a827",
+              "Name": "Green Beans",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "International Market",
+          "Items": [
+            {
+              "ID": "fd170f36-7617-4972-a5d3-5811ee49ea2d",
+              "Name": "Chinese Spicy Pork with Rice Noodles",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "f14ccb25-4c92-4d7e-9697-dd4b868067ab",
+              "Name": "Green Bean Stir Fry",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+              "Name": "Mini Spring Rolls",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": true
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "cb2eba43-01b6-4e1a-970d-4627ffe31591",
+              "Name": "International Sauces",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Parmesan Tomato",
+          "Items": [
+            {
+              "ID": "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+              "Name": "Pizza Toppers",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "5681c96b-68da-48f5-a88d-d9e534a5a404",
+              "Name": "Cheese Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "ab0a3d1b-5c01-495e-a85f-4c8ae8deaa32",
+              "Name": "Supreme Pizza",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "467e0be0-e979-4952-8fa6-4ecac9cfc332",
+              "Name": "Cinnamon Sticks",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Salami and Swiss",
+          "Items": [
+            {
+              "ID": "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+              "Name": "Deli Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "20f52c6f-9bca-4b33-b2ce-ff91bacee9a0",
+              "Name": "Sausage & Queso Dip",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "538f6f1b-e266-42da-bb57-4e96da5d6353",
+              "Name": "Tortilla Chips",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "42965e57-f502-400f-875a-5bfed6fe3195",
+              "Name": "Mandarin Oranges",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "0c65ef86-1674-4e5c-b262-7da962c9f406",
+              "Name": "Kettle Potato Chips",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "49e59de0-f53d-4ff2-9435-6d4fcc038f53",
+              "Name": "Peach Slices",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Sugar Hill",
+          "Items": [
+            {
+              "ID": "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+              "Name": "Sundae Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "e6f64b96-5602-4649-a2ac-6ee0165afd4f",
+              "Name": "Sugar Cookie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "c1fd7e66-d0b8-4c27-aaa8-178d811717fe",
+              "Name": "Cream Cheese Mixture for Fruit Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "1932ea90-fa2c-4793-84ce-278e92023a56",
+              "Name": "Pineapple Tidbits",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "42965e57-f502-400f-875a-5bfed6fe3195",
+              "Name": "Mandarin Oranges",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "9b980cda-4ff7-4f83-a3a6-7f084f44c3c8",
+              "Name": "Fresh Sliced Strawberries",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "01207df4-9021-4764-a9da-ff8f73da1f9a",
+              "Name": "Frosted Brownie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "0aaf03f0-6439-438a-b12e-94d0918c1c32",
+              "Name": "Pound Cake",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Simple Servings",
+          "Items": [
+            {
+              "ID": "ede229ff-5348-4da9-b1b5-977d068c9e8c",
+              "Name": "Roasted Butternut Cassoulet",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "8bb3efd7-a348-469d-af8c-5f32a9c7a827",
+              "Name": "Green Beans",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "Salads",
+          "Items": [
+            {
+              "ID": "6f395b9f-820c-430d-920f-8bb004905080",
+              "Name": "Salad Bar",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "a158d17e-1ab9-4f65-ba3e-c191f2f86c7b",
+              "Name": "Baked Potato Salad",
+              "IsVegetarian": false,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        },
+        {
+          "Name": "By Request",
+          "Items": [
+            {
+              "ID": "94f931a2-9812-452f-8843-d179e66190e4",
+              "Name": "Vegetarian Burger",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": true
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": true
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": true
+                }
+              ]
+            },
+            {
+              "ID": "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+              "Name": "GF White Bread",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "72449982-e58b-4d1f-a472-511a0ac6865a",
+              "Name": "GF Hamburger Bun",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "807ce933-8003-419a-b5c3-b7eef59b45a5",
+              "Name": "Vegan Shredded Mozzarella Cheese",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": true
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "4b533d25-da25-48d6-8053-1803c83b47a8",
+              "Name": "GF Cauliflower Crust Cheese Pizza",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": true
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "6b7a1b33-2117-459b-a115-cf49b2882c99",
+              "Name": "GF Double Chocolate Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "376f78d1-56ce-44ce-963a-c6710560c654",
+              "Name": "GF Blueberry Muffin",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": true
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": false
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+              "Name": "Italian Ice",
+              "IsVegetarian": false,
+              "NutritionReady": false
+            },
+            {
+              "ID": "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+              "Name": "Homefree Chocolate Chip Brownie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            },
+            {
+              "ID": "15ca873d-ce96-40af-ae25-547aec74789b",
+              "Name": "Homefree Chocolate Chip Cookie",
+              "IsVegetarian": true,
+              "NutritionReady": true,
+              "Allergens": [
+                {
+                  "Name": "Coconut",
+                  "Value": false
+                },
+                {
+                  "Name": "Eggs",
+                  "Value": false
+                },
+                {
+                  "Name": "Fish",
+                  "Value": false
+                },
+                {
+                  "Name": "Gluten",
+                  "Value": false
+                },
+                {
+                  "Name": "Milk",
+                  "Value": false
+                },
+                {
+                  "Name": "Peanuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Sesame",
+                  "Value": false
+                },
+                {
+                  "Name": "Shellfish",
+                  "Value": false
+                },
+                {
+                  "Name": "Soy",
+                  "Value": false
+                },
+                {
+                  "Name": "Tree Nuts",
+                  "Value": false
+                },
+                {
+                  "Name": "Vegetarian",
+                  "Value": true
+                },
+                {
+                  "Name": "Vegan",
+                  "Value": true
+                },
+                {
+                  "Name": "Wheat",
+                  "Value": false
+                }
+              ]
+            }
+          ],
+          "IconUrl": null,
+          "ForegroundColor": null,
+          "BackgroundColor": null,
+          "Notes": null
+        }
+      ]
+    }
+  ]
+}
