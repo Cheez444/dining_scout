@@ -1,6 +1,42 @@
 # Purdue Dining Report
 
-Generated: 2026-11-30 20:42:28 EST
+Generated: 2026-12-02 17:24:54 EST
+
+## 1bowl at Meredith Hall
+
+### Lunch
+
+#### Main Course
+- Chicken Empanada Bowl
+
+#### Vegetarian
+- Cheese Enchilada Bowl
+
+#### Salads
+- Salads and Wraps
+
+#### Smoothie Bowl
+- Fruit Punch Smoothie Bowl
+
+#### Yogurt Bowl
+- Yogurt & Fruit Bowl
+
+### Dinner
+
+#### Main Course
+- Chicken Empanada Bowl
+
+#### Vegetarian
+- Cheese Enchilada Bowl
+
+#### Salads
+- Salads and Wraps
+
+#### Smoothie Bowl
+- Fruit Punch Smoothie Bowl
+
+#### Yogurt Bowl
+- Yogurt & Fruit Bowl
 
 ## Earhart
 
@@ -8,17 +44,18 @@ Generated: 2026-11-30 20:42:28 EST
 
 #### Granite Grill
 - Scrambled Eggs (Vegetarian)
-- Ham and Cheese Quiche
-- Seasoned Fried Potatoes (Vegetarian)
-- Smokey Links
+- Homestyle Sausage Gravy
+- Buttermilk Biscuit (Vegetarian)
+- Bacon
+- Grilled Hash Browns (Vegetarian)
 - Hard Cooked Eggs (Vegetarian)
 
 #### The Pastry Shop
-- Mango Chunks (Vegetarian)
-- Mini Chocolate Chip Muffin (Vegetarian)
+- Buttered Chocolate Croissant (Vegetarian)
 - Vanilla Yogurt (Vegetarian)
 - Strawberry Yogurt (Vegetarian)
-- Kiwi (Vegetarian)
+- Mango Chunks (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 - Dark Chocolate Sea Salt Seed'nola (Vegetarian)
 - Gluten Free Granola (Vegetarian)
 - Whipped Cream Cheese (Vegetarian)
@@ -37,8 +74,8 @@ Generated: 2026-11-30 20:42:28 EST
 #### Oatmeal Bar
 - Oatmeal (Vegetarian)
 - Sliced Strawberries (Vegetarian)
-- Blueberries (Vegetarian)
-- Dried Apricots (Vegetarian)
+- Apple Special (Vegetarian)
+- Dried Bing Cherries (Vegetarian)
 - Raisins (Vegetarian)
 - Cinnamon (Vegetarian)
 - Brown Sugar (Vegetarian)
@@ -48,30 +85,37 @@ Generated: 2026-11-30 20:42:28 EST
 
 #### By Request
 - Vegetarian Breakfast Patty (Vegetarian)
-- GF Blueberry Muffin (Vegetarian)
 - GF White Bread (Vegetarian)
 - Rice Chex Cereal (Vegetarian)
+- GF Blueberry Muffin (Vegetarian)
+- GF White Bread (Vegetarian)
 - Udi's Plain GF Bagel (Vegetarian)
 
 ### Lunch
 
 #### Granite Grill
-- Spicy Chicken Sandwich
-- Cheddar Jalapeno Potato Nugget (Vegetarian)
-- Hidden Valley Ranch Dressing (Vegetarian)
+- Philly Cheesesteak Bar
+- Fajita Peppers and Onions (Vegetarian)
+- Fried Pickles (Vegetarian)
+- Jalapeno Ranch Dressing (Vegetarian)
 
 #### Heartland Classics
-- Baked Potato Bar
+- Four Cheese Pasta (Vegetarian)
+- Roasted Brussels Sprouts (Vegetarian)
+- California Vegetables (Vegetarian)
+- Garlic Breadstick (Vegetarian)
+- Mini Corn Dogs
 
 #### Aviator Snacks
-- Roasted Street Corn Dip (Vegetarian)
 - Beef & Queso Dip
 - Tri Color Tortilla Chips (Vegetarian)
 
 #### The Gallery
-- Chinese Spicy Pork with Rice Noodles
-- Mini Spring Rolls (Vegetarian)
-- Tempura Sweet and Sour Sauce (Vegetarian)
+- Moo Shu Pork
+- 8" Flour Tortilla (Vegetarian)
+- Hoisin Sauce (Vegetarian)
+- Vegetable Tikkis (Vegetarian)
+- Spicy Cilantro Chutney (Vegetarian)
 - Long Grain Rice (Vegetarian)
 - Fried Rice (Vegetarian)
 
@@ -80,14 +124,14 @@ Generated: 2026-11-30 20:42:28 EST
 - Margherita Pizza
 
 #### The Pastry Shop
-- White Chocolate Macadamia Cookie (Vegetarian)
-- Andes Mint Chocolate Cake (Vegetarian)
-- Blueberry Crisp (Vegetarian)
+- Chocolate Eclair Torte (Vegetarian)
+- Dutch Apple Pie (Vegetarian)
+- Double Chocolate Cookie
 
 #### Salad Stop
-- Mango Chunks (Vegetarian)
 - Salad Bar
-- Kiwi (Vegetarian)
+- Mango Chunks (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 - Dark Chocolate Sea Salt Seed'nola (Vegetarian)
 
 #### Souper Deli
@@ -96,6 +140,7 @@ Generated: 2026-11-30 20:42:28 EST
 #### By Request
 - GF Hamburger Bun (Vegetarian)
 - GF White Bread (Vegetarian)
+- GF Hot Dog Bun (Vegetarian)
 - Vegan Shredded Mozzarella Cheese (Vegetarian)
 - GF Blueberry Muffin (Vegetarian)
 - Homefree Chocolate Chip Cookie (Vegetarian)
@@ -103,30 +148,30 @@ Generated: 2026-11-30 20:42:28 EST
 - Vegetarian Burger (Vegetarian)
 - Thai Curry Veggie Burger (Vegetarian)
 - Italian Ice
-- GF Hot Dog Bun (Vegetarian)
 
 ### Dinner
 
 #### Granite Grill
-- Spicy Chicken Sandwich
-- Cheddar Jalapeno Potato Nugget (Vegetarian)
-- Hidden Valley Ranch Dressing (Vegetarian)
+- Philly Cheesesteak Bar
+- Peppers and Onions (Vegetarian)
+- Fried Pickles (Vegetarian)
+- Jalapeno Ranch Dressing (Vegetarian)
 
 #### Heartland Classics
-- Country Fried Steak
-- Whipped Potatoes (Vegetarian)
-- Country Gravy (Vegetarian)
-- Green Beans (Vegetarian)
-- Vegan Quinoa and Peppers (Vegetarian)
+- Chicken Tikka Masala
+- Paneer Curry (Vegetarian)
+- Tandoori Naan (Vegetarian)
+- Basmati Rice (Vegetarian)
+- Curried Cauliflower (Vegetarian)
 
 #### Aviator Snacks
-- Roasted Street Corn Dip (Vegetarian)
+- Beef & Queso Dip
 - Tri Color Tortilla Chips (Vegetarian)
 
 #### The Gallery
-- Chinese Spicy Pork with Rice Noodles
-- Pork Potstickers
-- Potsticker Sauce
+- Moo Shu Chicken
+- Vegetable Tikkis (Vegetarian)
+- Spicy Cilantro Chutney (Vegetarian)
 - Long Grain Rice (Vegetarian)
 - Fried Rice (Vegetarian)
 
@@ -135,22 +180,23 @@ Generated: 2026-11-30 20:42:28 EST
 - Margherita Pizza
 
 #### The Pastry Shop
-- White Chocolate Macadamia Cookie (Vegetarian)
-- Andes Mint Chocolate Cake (Vegetarian)
-- Blueberry Crisp (Vegetarian)
+- Double Chocolate Brownie Cookie (Vegetarian)
+- Chocolate Eclair Torte (Vegetarian)
+- Dutch Apple Pie (Vegetarian)
 
 #### Salad Stop
 - Salad Bar
-- Kiwi (Vegetarian)
-- Pineapple Chunks (Vegetarian)
+- Mango Chunks (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 - Dark Chocolate Sea Salt Seed'nola (Vegetarian)
 
 #### Souper Deli
 - Deli Bar
 
 #### By Request
-- GF White Bread (Vegetarian)
 - GF Hamburger Bun (Vegetarian)
+- GF White Bread (Vegetarian)
+- GF Hot Dog Bun (Vegetarian)
 - Vegan Shredded Mozzarella Cheese (Vegetarian)
 - GF Blueberry Muffin (Vegetarian)
 - Homefree Chocolate Chip Cookie (Vegetarian)
@@ -158,7 +204,6 @@ Generated: 2026-11-30 20:42:28 EST
 - Vegetarian Burger (Vegetarian)
 - Thai Curry Veggie Burger (Vegetarian)
 - Italian Ice
-- GF Hot Dog Bun (Vegetarian)
 
 ## Ford
 
@@ -168,23 +213,19 @@ Generated: 2026-11-30 20:42:28 EST
 - Scrambled Eggs (Vegetarian)
 - Hard Cooked Eggs (Vegetarian)
 - Fried Potatoes (Vegetarian)
-- Bacon
-- Biscuits (Vegetarian)
-- English Muffin (Vegetarian)
-- Maple Belgian Waffle (Vegetarian)
-- American Cheese (Vegetarian)
+- Sausage Links
+- Ham Egg & Swiss Bake
 
 #### Salami and Swiss
 - Bread and Condiments
 - Oatmeal and Pancake Toppers
 - Pancakes (Vegetarian)
-- Mandarin Oranges (Vegetarian)
+- Mixed Fresh Grapes (Vegetarian)
+- Sliced Pears (Vegetarian)
 - Oatmeal (Vegetarian)
-- Mixed berries
 
 #### Sugar Hill
-- Assorted Scones
-- Vanilla Glaze (Vegetarian)
+- Pumpkin Bread (Vegetarian)
 
 #### By Request
 - GF White Bread (Vegetarian)
@@ -195,60 +236,54 @@ Generated: 2026-11-30 20:42:28 EST
 ### Lunch
 
 #### BoilerQ
-- Mini Corn Dogs
-- Breaded Onion Rings (Vegetarian)
-- Zesty Sauce (Vegetarian)
-- BBQ Tofu (Vegetarian)
-- Corn (Vegetarian)
-- Baked Beans (Vegetarian)
+- Hamburger
+- Hamburger Bun (Vegetarian)
+- Grill Toppers
+- Thin Cut Fries (Vegetarian)
+- Battered Green Beans (Vegetarian)
+- Chipotle Ranch Dip (Vegetarian)
+- Smoky Honey BBQ Sauce (Vegetarian)
 
 #### Potāto, Potäto
-- Baked Potato (Vegetarian)
+- BoilerQ BBQ Chicken Drumstick
+- Roasted Brussels Sprouts (Vegetarian)
+- Loaded Mashed Potatoes
+- Roasted Grape Tomatoes (Vegetarian)
+- Garlic Cheese Biscuit (Vegetarian)
 - Whipped Butter (Vegetarian)
-- Cheese Sauce (Vegetarian)
-- Bacon Bits
-- Fresh Broccoli Florets (Vegetarian)
-- Shredded Cheddar Cheese (Vegetarian)
-- Diced Tomatoes (Vegetarian)
-- Sour Cream (Vegetarian)
-- Chopped Green Onions (Vegetarian)
-- Baked Sweet Potato (Vegetarian)
-- Cinnamon Honey Butter (Vegetarian)
-- Roasted Chickpeas (Vegetarian)
 
 #### International Market
-- Chinese Spicy Pork with Rice Noodles
-- Green Bean Stir Fry (Vegetarian)
-- Mini Spring Rolls (Vegetarian)
-- International Sauces
+- Green Curry Thai Chicken
+- Jasmine Rice (Vegetarian)
+- Sauteed Zucchini and Yellow Squash (Vegetarian)
+- Coconut Curry Butternut Squash Soup (Vegetarian)
 
 #### Parmesan Tomato
-- Pizza Toppers
-- Supreme Pizza
-- Cinnamon Sticks (Vegetarian)
+- Pizza Toppers 
+- Pepperoni Pizza
 - Cheese Pizza (Vegetarian)
+- Mediterranean Pizza (Vegetarian)
 
 #### Salami and Swiss
 - Deli Bar
 - Sausage & Queso Dip
 - Tortilla Chips (Vegetarian)
-- Mandarin Oranges (Vegetarian)
+- Mixed Fresh Grapes (Vegetarian)
+- Pear Slices (Vegetarian)
 - Kettle Potato Chips (Vegetarian)
-- Peaches
 
 #### Sugar Hill
 - Sundae Bar
-- Sugar Cookie (Vegetarian)
-- Cream Cheese Mixture for Fruit Pizza (Vegetarian)
-- Pineapple Tidbits (Vegetarian)
-- Mandarin Oranges (Vegetarian)
-- Frosted Brownie (Vegetarian)
-- Lemon Bundt Cake (Vegetarian)
+- White Chocolate Macadamia Cookie (Vegetarian)
+- Thai Sticky Rice Dessert (Vegetarian)
+- Coconut Sauce for Thai Sticky Rice (Vegetarian)
+- Mango Chunks (Vegetarian)
+- Chocolate Marble Cake (Vegetarian)
 
 #### Simple Servings
-- Baked Potato (Vegetarian)
-- Fresh Broccoli Florets (Vegetarian)
-- Roasted Chickpeas (Vegetarian)
+- Jasmine Rice (Vegetarian)
+- Coconut Curry Butternut Squash Soup (Vegetarian)
+- Sauteed Zucchini and Yellow Squash (Vegetarian)
 
 #### Salads
 - Salad Bar
@@ -269,52 +304,54 @@ Generated: 2026-11-30 20:42:28 EST
 ### Dinner
 
 #### BoilerQ
+- Hamburger
+- Hamburger Bun (Vegetarian)
+- Grill Toppers
 - Thin Cut Fries (Vegetarian)
-- Baked Beans (Vegetarian)
-- Corn (Vegetarian)
-- BBQ Tofu (Vegetarian)
-- Chicken Strips
+- Battered Green Beans (Vegetarian)
+- Chipotle Ranch Dip (Vegetarian)
+- Smoky Honey BBQ Sauce (Vegetarian)
 
 #### Potāto, Potäto
+- Barbecue Pork Loin
+- Roasted Brussels Sprouts (Vegetarian)
+- Loaded Mashed Potatoes
+- Roasted Grape Tomatoes (Vegetarian)
+- Garlic Cheese Biscuit (Vegetarian)
 - Whipped Butter (Vegetarian)
-- Roasted Butternut Cassoulet (Vegetarian)
-- Wild Rice Pilaf with Sundried Tomatoes (Vegetarian)
-- Dinner Rolls
-- Green Beans
-- Ancho Chile Pork Loin
 
 #### International Market
-- Chinese Spicy Pork with Rice Noodles
-- Mini Spring Rolls (Vegetarian)
-- International Sauces
+- Green Curry Thai Chicken
+- Jasmine Rice (Vegetarian)
+- Sauteed Zucchini and Yellow Squash (Vegetarian)
+- Coconut Curry Butternut Squash Soup (Vegetarian)
 
 #### Parmesan Tomato
-- Pizza Toppers
+- Pizza Toppers 
+- Pepperoni Pizza
 - Cheese Pizza (Vegetarian)
-- Supreme Pizza
-- Cinnamon Sticks (Vegetarian)
+- Mediterranean Pizza (Vegetarian)
 
 #### Salami and Swiss
 - Deli Bar
 - Sausage & Queso Dip
 - Tortilla Chips (Vegetarian)
-- Mandarin Oranges (Vegetarian)
+- Mixed Fresh Grapes (Vegetarian)
+- Pear Slices (Vegetarian)
 - Kettle Potato Chips (Vegetarian)
-- Peach Slices
 
 #### Sugar Hill
 - Sundae Bar
-- Sugar Cookie (Vegetarian)
-- Cream Cheese Mixture for Fruit Pizza (Vegetarian)
-- Pineapple Tidbits (Vegetarian)
-- Mandarin Oranges (Vegetarian)
-- Fresh Sliced Strawberries (Vegetarian)
-- Frosted Brownie (Vegetarian)
-- Pound Cake
+- White Chocolate Macadamia Cookie (Vegetarian)
+- Thai Sticky Rice Dessert (Vegetarian)
+- Coconut Sauce for Thai Sticky Rice (Vegetarian)
+- Mango Chunks (Vegetarian)
+- Chocolate Marble Cake (Vegetarian)
 
 #### Simple Servings
-- Roasted Butternut Cassoulet (Vegetarian)
-- Green Beans
+- Coconut Curry Butternut Squash Soup (Vegetarian)
+- Jasmine Rice (Vegetarian)
+- Sauteed Zucchini and Yellow Squash (Vegetarian)
 
 #### Salads
 - Salad Bar
@@ -339,59 +376,74 @@ Generated: 2026-11-30 20:42:28 EST
 ### Lunch
 
 #### SafeBytes - Top 9 Free
-- Chicken Thighs with Princess Rub
-- Allergy Free Mixed Fruit Crisp (Vegetarian)
-- Asparagus Cuts & Tips
-- Roasted Potatoes
+- Carved Ham
+- Pineapple Glaze (Vegetarian)
+- Baked Sweet Potato (Vegetarian)
+- Brown Sugar (Vegetarian)
+- Violife Plant Based Butter (Vegetarian)
+- Allergen Free Creamy Coleslaw (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
+- Allergen Free Apple Pie (Vegetarian)
 
 #### Clickbait
-- Rotini (Vegetarian)
+- Spaghetti (Vegetarian)
+- Meatballs with Marinara
+- French Hinged Bun (Vegetarian)
 - Marinara Sauce (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
 - Crushed Red Pepper (Vegetarian)
 - Grated Parmesan Cheese (Vegetarian)
-- Texas Toast Garlic Bread
+- Garlic Cheese Bread (Vegetarian)
 
 #### Power Up
-- Greek Mozzarella Fish
-- Vegan Pub Fried Fish (Vegetarian)
-- Roasted Garlic Herb Fingerling Potatoes (Vegetarian)
-- Roasted Cauliflower
+- Grilled Cheese (Vegetarian)
+- Roasted Red Pepper and Gouda Soup (Vegetarian)
+- Vegetarian Potato Soup (Vegetarian)
+- Bacon Bits
+- Shredded Cheddar & Mont. Jack Cheese (Vegetarian)
+- Saltine Cracker (Vegetarian)
 
 #### Cookie Cache
-- Cran & Blueberry White Choc Chip Cookie (Vegetarian)
-- Fudge Ribbon Cake (Vegetarian)
-- Pumpkin Pie
+- Cookies & Cream Cake (Vegetarian)
+- M & M Brownie (Vegetarian)
+- Oatmeal Chocolate Chip Cookie
 
 #### Bit by Bit
-- Sandwich Toppers
-- Hamburger Bun (Vegetarian)
-- Spicy Breaded Chicken Breast
-- Bread and Butter Pickle (Vegetarian)
-- Hot Honey Sauce (Vegetarian)
-- Crinkle Cut Fries (Vegetarian)
+- French Hinged Bun (Vegetarian)
+- BBQ Pork Ribette
+- Dill Pickle Slices (Vegetarian)
+- Sliced Onions (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Kettle Potato Chips (Vegetarian)
 
 #### Big Bytes
-- Lasagna
-- Texas Toast Garlic Bread
-- Roasted Cauliflower
+- Kristina's Sweet Heat Chicken Wings
+- Boneless Chicken Wings
+- Frank's Red Hot Buffalo Sauce (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Hidden Valley Ranch Dressing (Vegetarian)
+- Bleu Cheese Dressing (Vegetarian)
+- Baby Carrots (Vegetarian)
+- Celery Sticks (Vegetarian)
+- Crinkle Cut Fries (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
 
 #### Data Crunch
 - Salad Bar
 - Yogurt Bar
-- Mango Cubes (Vegetarian)
-- Peach Slices (Vegetarian)
+- Sliced Honeydew (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 
 #### Firewall
-- Pita Bread (Vegetarian)
-- Halal Chicken Shawarma
-- Shredded Lettuce (Vegetarian)
-- Diced Tomatoes (Vegetarian)
-- Diced Onion (Vegetarian)
-- Crumbled Feta Cheese (Vegetarian)
-- Garlic Hummus (Vegetarian)
-- Tzatziki Sauce (Vegetarian)
-- Kettle Potato Chips (Vegetarian)
+- Kristina's Sweet Heat Chicken Wings
+- Boneless Chicken Wings
+- Frank's Red Hot Buffalo Sauce (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Hidden Valley Ranch Dressing (Vegetarian)
+- Bleu Cheese Dressing (Vegetarian)
+- Baby Carrots (Vegetarian)
+- Celery Sticks (Vegetarian)
+- Crinkle Cut Fries (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
 
 #### By Request
 - Veggie Burger (Vegetarian)
@@ -404,53 +456,63 @@ Generated: 2026-11-30 20:42:28 EST
 ### Late Lunch
 
 #### SafeBytes - Top 9 Free
-- Chicken Thighs with Princess Rub
-- Roasted Garlic Herb Fingerling Potatoes (Vegetarian)
-- Allergy Free Mixed Fruit Crisp (Vegetarian)
-- Asparagus Cuts & Tips
+- Carved Ham
+- Pineapple Glaze (Vegetarian)
+- Baked Sweet Potato (Vegetarian)
+- Violife Plant Based Butter (Vegetarian)
+- Brown Sugar (Vegetarian)
+- Allergen Free Creamy Coleslaw (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
+- Allergen Free Apple Pie (Vegetarian)
 
 #### Clickbait
-- Rotini (Vegetarian)
+- Spaghetti (Vegetarian)
+- Meatballs with Marinara
+- French Hinged Bun (Vegetarian)
 - Marinara Sauce (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
 - Crushed Red Pepper (Vegetarian)
 - Grated Parmesan Cheese (Vegetarian)
-- Texas Toast Garlic Bread
+- Garlic Cheese Bread (Vegetarian)
 
 #### Power Up
-- Greek Mozzarella Fish
-- Vegan Pub Fried Fish (Vegetarian)
-- Mixed Vegetables
+- Grilled Cheese (Vegetarian)
+- Roasted Red Pepper and Gouda Soup (Vegetarian)
+- Vegetarian Potato Soup (Vegetarian)
+- Bacon Bits
+- Shredded Cheddar & Mont. Jack Cheese (Vegetarian)
+- Saltine Cracker (Vegetarian)
 
 #### Cookie Cache
-- Cran & Blueberry White Choc Chip Cookie (Vegetarian)
-- Fudge Ribbon Cake (Vegetarian)
-- Pumpkin Pie
+- Sugar Cookie (Vegetarian)
+- Cookies & Cream Cake (Vegetarian)
+- M & M Brownie (Vegetarian)
 
 #### Bit by Bit
-- Sandwich Toppers
-- Hamburger Bun (Vegetarian)
-- Spicy Breaded Chicken Breast
-- Bread and Butter Pickle (Vegetarian)
-- Hot Honey Sauce (Vegetarian)
-- Crinkle Cut Fries (Vegetarian)
+- French Hinged Bun (Vegetarian)
+- BBQ Pork Ribette
+- Dill Pickle Slices (Vegetarian)
+- Sliced Onions (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Kettle Potato Chips (Vegetarian)
 
 #### Data Crunch
 - Salad Bar
 - Yogurt Bar
-- Mango Cubes (Vegetarian)
-- Peach Slices (Vegetarian)
+- Sliced Honeydew (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 
 #### Firewall
-- Pita Bread (Vegetarian)
-- Halal Chicken Shawarma
-- Shredded Lettuce (Vegetarian)
-- Diced Tomatoes (Vegetarian)
-- Diced Onion (Vegetarian)
-- Crumbled Feta Cheese (Vegetarian)
-- Garlic Hummus (Vegetarian)
-- Tzatziki Sauce (Vegetarian)
-- Kettle Potato Chips (Vegetarian)
+- Kristina's Sweet Heat Chicken Wings
+- Boneless Chicken Wings
+- Honey Chipotle Wing Sauce (Vegetarian)
+- Frank's Red Hot Buffalo Sauce (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Hidden Valley Ranch Dressing (Vegetarian)
+- Bleu Cheese Dressing (Vegetarian)
+- Baby Carrots (Vegetarian)
+- Celery Sticks (Vegetarian)
+- Crinkle Cut Fries (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
 
 #### By Request
 - Veggie Burger (Vegetarian)
@@ -463,52 +525,70 @@ Generated: 2026-11-30 20:42:28 EST
 ### Dinner
 
 #### SafeBytes - Top 9 Free
-- Roasted Garlic Herb Fingerling Potatoes (Vegetarian)
-- Allergy Free Mixed Fruit Crisp (Vegetarian)
-- Diced Carrots 
-- Austin Blues Pulled Pork
+- Carved Ham
+- Pineapple Glaze (Vegetarian)
+- Baked Sweet Potato (Vegetarian)
+- Violife Plant Based Butter (Vegetarian)
+- Brown Sugar (Vegetarian)
+- Allergen Free Creamy Coleslaw (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
+- Allergen Free Apple Pie (Vegetarian)
 
 #### Clickbait
-- Rotini (Vegetarian)
+- Spaghetti (Vegetarian)
+- Meatballs with Marinara
+- French Hinged Bun (Vegetarian)
 - Marinara Sauce (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
 - Crushed Red Pepper (Vegetarian)
 - Grated Parmesan Cheese (Vegetarian)
+- Garlic Cheese Bread (Vegetarian)
 
 #### Power Up
-- Greek Mozzarella Fish
-- Vegan Pub Fried Fish (Vegetarian)
-- Roasted Garlic Herb Fingerling Potatoes (Vegetarian)
+- Grilled Cheese (Vegetarian)
+- Roasted Red Pepper and Gouda Soup (Vegetarian)
+- Vegetarian Potato Soup (Vegetarian)
+- Bacon Bits
+- Shredded Cheddar & Mont. Jack Cheese (Vegetarian)
+- Saltine Cracker (Vegetarian)
 
 #### Cookie Cache
-- Cran & Blueberry White Choc Chip Cookie (Vegetarian)
-- Fudge Ribbon Cake (Vegetarian)
-- Pumpkin Pie
+- Sugar Cookie (Vegetarian)
+- Cookies & Cream Cake (Vegetarian)
+- M & M Brownie (Vegetarian)
 
 #### Bit by Bit
-- Sandwich Toppers
-- Hamburger Bun (Vegetarian)
-- Bread and Butter Pickle (Vegetarian)
-- Hot Honey Sauce (Vegetarian)
-- Crinkle Cut Fries (Vegetarian)
-- Breaded pork  Tenderloin 
+- French Hinged Bun (Vegetarian)
+- BBQ Pork Ribette
+- Dill Pickle Slices (Vegetarian)
+- Sliced Onions (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Kettle Potato Chips (Vegetarian)
+
+#### Big Bytes
+- Beef Teriyaki Stir Fry
+- Long Grain Rice (Vegetarian)
+- Pork Potstickers
+- Potsticker Sauce
+- Broccoli Cauliflower Mix (Vegetarian)
 
 #### Data Crunch
 - Salad Bar
 - Yogurt Bar
-- Mango Cubes (Vegetarian)
-- Peach Slices (Vegetarian)
+- Sliced Honeydew (Vegetarian)
+- Mandarin Oranges (Vegetarian)
 
 #### Firewall
-- Pita Bread (Vegetarian)
-- Halal Chicken Shawarma
-- Shredded Lettuce (Vegetarian)
-- Diced Tomatoes (Vegetarian)
-- Diced Onion (Vegetarian)
-- Crumbled Feta Cheese (Vegetarian)
-- Garlic Hummus (Vegetarian)
-- Tzatziki Sauce (Vegetarian)
-- Kettle Potato Chips (Vegetarian)
+- Kristina's Sweet Heat Chicken Wings
+- Boneless Chicken Wings
+- Honey Chipotle Wing Sauce (Vegetarian)
+- Frank's Red Hot Buffalo Sauce (Vegetarian)
+- Ken's Cannonball BBQ Sauce (Vegetarian)
+- Hidden Valley Ranch Dressing (Vegetarian)
+- Bleu Cheese Dressing (Vegetarian)
+- Baby Carrots (Vegetarian)
+- Celery Sticks (Vegetarian)
+- Crinkle Cut Fries (Vegetarian)
+- Broccoli Cauliflower Mix (Vegetarian)
 
 #### By Request
 - Veggie Burger (Vegetarian)
@@ -517,6 +597,97 @@ Generated: 2026-11-30 20:42:28 EST
 - Homefree Chocolate Chip Cookie (Vegetarian)
 - Italian Ice
 - Homefree Chocolate Chip Brownie (Vegetarian)
+
+## Pete's Za at Tarkington Hall
+
+### Lunch/Dinner
+
+#### Main Course
+- CheesZa (Vegetarian)
+- Zapperoni
+- Saus-Zage
+- VeggieZ (Vegetarian)
+- Garlic CheeZY Bread (Vegetarian)
+- Chocolate Chip Brownie DeZZert Za (Vegetarian)
+- Chocolate Chip Cookie DeZZert Za (Vegetarian)
+- Chicken Zalfredo Pasta
+- Mac N White CheeZa Pasta (Vegetarian)
+- Meatza Pasta
+- ItZa Buffalo
+
+#### Grab & Go
+- Buffalo Style Chicken Salad Bites
+- Energy Bites (Vegetarian)
+- Quinoa Hummus & Veggie Bites (Vegetarian)
+- Mega Breakfast Burrito
+- Oreo Cheesecake (Vegetarian)
+- Strawberry Cheesecake (Vegetarian)
+- Canadian Bacon Egg Cheese Croissant
+- Strawberry Granola Parfait
+- Banana Cream Pudding (Vegetarian)
+- Oreo Chocolate Pudding (Vegetarian)
+- Chef Salad
+- Chicken Caesar Salad
+- Garden Salad (Vegetarian)
+- Mozzarella Tomato Salad (Vegetarian)
+- Classic Italian Sandwich
+- Ham & Dijon Sandwich
+- Ham & Turkey Sandwich
+- Kickin Chicken Sandwich
+- Nutella Berry Crunch Sandwich (Vegetarian)
+- PB&J Crunch Sandwich (Vegetarian)
+- Sausage Egg Swiss on Cinn French Toast
+- Smoked Ham Sliders
+- Trio Slider Sandwich
+- Tuna Salad on 9 Grain
+- Turkey & Cheddar on Sourdough
+- Chicken Salad Snacker
+- Chicken Caesar Wrap
+- Club Wrap
+- Veggie Hummus Wrap (Vegetarian)
+- Greek Yogurt Parfait with Blueberries
+
+### Dinner
+
+## Sushi Boss at South Hall
+
+### Lunch
+
+#### Sushi Boss
+- Spicy Crab Salad Bowl
+- California Roll
+- Crab Philly Roll
+- Crunchy Roll
+- Firecracker Roll
+- Greenhouse Roll
+- Philadelphia Roll
+- Shrimpin Aint Easy Roll
+- Spicy California Roll
+- Spicy Crab Rangoon Roll
+- Spicy Salmon Roll
+- Spicy Tuna Roll
+- Hawaiian Poke Bowl
+- Tropical Spicy Shrimp Bowl
+- Charashi Bowl
+
+### Dinner
+
+#### Sushi Boss
+- California Roll
+- Crab Philly Roll
+- Crunchy Roll
+- Firecracker Roll
+- Greenhouse Roll
+- Philadelphia Roll
+- Shrimpin Aint Easy Roll
+- Spicy California Roll
+- Spicy Crab Rangoon Roll
+- Spicy Salmon Roll
+- Spicy Tuna Roll
+- Charashi Bowl
+- Spicy Crab Salad Bowl
+- Tropical Spicy Shrimp Bowl
+- Hawaiian Poke Bowl
 
 ## Wiley
 
@@ -527,18 +698,18 @@ Generated: 2026-11-30 20:42:28 EST
 
 #### Classic Flavors
 - Scrambled Eggs (Vegetarian)
-- Sausage Links
-- Garden Scramble (Vegetarian)
-- Seasoned Fried Potatoes (Vegetarian)
+- Smokey Links
+- Cheddar Jalapeno Potato Nugget (Vegetarian)
+- Chili Rellenos Casserole (Vegetarian)
+- Salsa Verde (Vegetarian)
 - Hard Cooked Eggs (Vegetarian)
 
 #### Fresh Tastes
-- Chamoy Sauce (Vegetarian)
-- Tropical Fruit Salad (Vegetarian)
+- Applesauce (Vegetarian)
 
 #### Delectables
-- Assorted Scones
-- Chocolate Chip Bread (Vegetarian)
+- Assorted Donuts
+- Cinnamon Coffeecake (Vegetarian)
 
 #### By Request
 - Margarine Cup (Vegetarian)
@@ -549,12 +720,11 @@ Generated: 2026-11-30 20:42:28 EST
 ### Lunch
 
 #### La Fonda
-- Chicken Carnitas
-- Cilantro Green Rice (Vegetarian)
-- Seasoned Fried Potatoes (Vegetarian)
+- Beef Birria
+- Rudy's Spanish Rice
 - 6" Yellow Corn Tortilla (Vegetarian)
 - 5" Flour Tortilla (Vegetarian)
-- Yucatan Pickled Onions (Vegetarian)
+- Salsa Nacha (Vegetarian)
 - La Fonda Station
 - Queso Cheese Dip (Vegetarian)
 
@@ -563,31 +733,34 @@ Generated: 2026-11-30 20:42:28 EST
 - Sizzling Pasta
 
 #### Classic Flavors
-- Grilled Cheese (Vegetarian)
-- Creamy Broccoli Cheese Soup
-- Chunky Tomato Basil Soup (Vegetarian)
-- Peas (Vegetarian)
+- General Tso Chicken
+- Long Grain Rice (Vegetarian)
+- Pork Potstickers
+- Potsticker Sauce
+- Roasted Broccoli (Vegetarian)
 
 #### Mozzarella Fresca
-- Chicken Alfredo Pizza
+- Cheez Stix (Vegetarian)
+- Garlic Butter (Vegetarian)
+- Marinara Sauce (Vegetarian)
 
 #### Fresh Tastes
 - Salad Bar
-- Chamoy Sauce (Vegetarian)
-- Tropical Fruit Salad (Vegetarian)
+- Applesauce (Vegetarian)
 
 #### Gluten Friendly
-- Chicken Thighs in Mango Habanero Sauce
+- Fish with Ginger and Scallions
 - Long Grain Rice (Vegetarian)
-- Peas (Vegetarian)
+- Roasted Broccoli (Vegetarian)
 
 #### Delectables
-- Death By Chocolate Dessert Bar (Vegetarian)
-- Chocolate Chip Cookie (Vegetarian)
+- Delicious Glazed Lemon Cake (Vegetarian)
+- Oreo Cookie Blondie Brownie (Vegetarian)
+- Peanut Butter Monster Cookie (Vegetarian)
 
 #### Vegetarian
-- Pretzel Bites (Vegetarian)
-- Cheese Sauce (Vegetarian)
+- Korean Fried Tofu Cubes (Vegetarian)
+- Roasted Broccoli (Vegetarian)
 
 #### By Request
 - GF Hamburger Bun (Vegetarian)
@@ -603,48 +776,48 @@ Generated: 2026-11-30 20:42:28 EST
 ### Dinner
 
 #### La Fonda
-- Chorichicken Strips
+- Chili Verde Chicken Empanada
 - Cilantro Green Rice (Vegetarian)
-- Santa Fe Corn (Vegetarian)
-- 5" Flour Tortilla (Vegetarian)
+- Rachel's Refried Beans (Vegetarian)
+- Salad Mexican (Ensalada) (Vegetarian)
 - La Fonda Station
 - Queso Cheese Dip (Vegetarian)
 
 #### Romeo & Parmesan
-- Rotini (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
-- Marinara Sauce (Vegetarian)
-- Shredded 3 Cheese Blend (Vegetarian)
-- Grated Parmesan Cheese (Vegetarian)
-- Crushed Red Pepper (Vegetarian)
+- Garlic Herb Chicken Strip
+- Sizzling Pasta
 
 #### Classic Flavors
-- Country Fried Steak
-- Garlic Mashed Potatoes (Vegetarian)
-- Cream Gravy
-- Broccoli Florets (Vegetarian)
+- Tri Tip Garlic Herb Steak
+- Garlic Smashed Yukon Potatoes (Vegetarian)
+- Chimichurri Sauce (Vegetarian)
+- Sweet Yeasty Rolls (Vegetarian)
+- Whipped Butter (Vegetarian)
+- Whipped Margarine (Vegetarian)
+- Garlic Roasted Green Beans (Vegetarian)
 
 #### Mozzarella Fresca
-- Chicken Alfredo Pizza
+- Cheez Stix (Vegetarian)
+- Marinara Sauce (Vegetarian)
+- Garlic Butter (Vegetarian)
 
 #### Fresh Tastes
 - Salad Bar
-- Chamoy Sauce (Vegetarian)
-- Tropical Fruit Salad (Vegetarian)
+- Applesauce (Vegetarian)
 
 #### Gluten Friendly
-- Chicken Thighs in Mango Habanero Sauce
 - Long Grain Rice (Vegetarian)
-- Broccoli Florets (Vegetarian)
+- Garlic Roasted Green Beans (Vegetarian)
+- Chicken Curry
 
 #### Delectables
-- Peach Cobbler (Vegetarian)
-- Death By Chocolate Dessert Bar (Vegetarian)
-- Chocolate Chip Cookie (Vegetarian)
+- Delicious Glazed Lemon Cake (Vegetarian)
+- Oreo Cookie Blondie Brownie (Vegetarian)
+- Peanut Butter Monster Cookie (Vegetarian)
 
 #### Vegetarian
-- Mexican Corn Dip (Vegetarian)
-- Tortilla Chips (Vegetarian)
+- Vegetarian Mei Fun (Vegetarian)
+- Garlic Roasted Green Beans (Vegetarian)
 
 #### By Request
 - GF Hamburger Bun (Vegetarian)
@@ -662,40 +835,47 @@ Generated: 2026-11-30 20:42:28 EST
 ### Lunch
 
 #### SoHo International Market
-- Halal Buffalo Lime Chicken Thighs
-- Roasted Sweet Whipped Potatoes (Vegetarian)
-- Cheddar Jalapeno Cornbread (Vegetarian)
-- Roasted Broccoli (Vegetarian)
-- Herb Focaccia Bread (Vegetarian)
-- Marinara Sauce (Vegetarian)
+- Halal Shepherds Pie
+- Butternut Squash with Honey and Thyme (Vegetarian)
+- Sweet Yeasty Rolls (Vegetarian)
+- Whole Green Beans (Vegetarian)
+- Tortilla Chips (Vegetarian)
+- Beef Queso Dip Halal
+
+#### Halal
+- Halal Shepherds Pie
+- Butternut Squash with Honey and Thyme (Vegetarian)
+- Sweet Yeasty Rolls (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Regent Grill
 - Hamburger
-- Breaded Pork Tenderloin
-- Caramelized Onions (Vegetarian)
-- Swiss Cheese (Vegetarian)
-- Black Jack Burger Sauce (Vegetarian)
-- Hamburger Bun (Vegetarian)
+- Burger Salmon
+- Curry Mayonnaise (Vegetarian)
+- Roasted Red Peppers (Vegetarian)
+- Cilantro (Vegetarian)
+- Guacamole Dip (Vegetarian)
+- Kaiser Bun  (Vegetarian)
 - Sandwich Toppers
-- Cheddar Jalapeno Potato Nugget (Vegetarian)
-- Creamy Coleslaw (Vegetarian)
+- Sweet Potato Wedge Fries (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Portobello Road - Vegetarian
-- Cauliflower and Chickpeas with Pasta (Vegetarian)
-- Crispy Turmeric Chickpeas (Vegetarian)
-- Garlic and Herb Breadstick (Vegetarian)
-- Marinara Sauce (Vegetarian)
-- Grilled Broccoli and Mushrooms (Vegetarian)
+- Vegetarian Stromboli (Vegetarian)
+- Italian White Beans (Vegetarian)
+- Ranch Potato Wedges (Vegetarian)
+- Ranch Dip (Vegetarian)
+- Roasted Broccoli (Vegetarian)
 
 #### Pasta Bar
-- Cheese Lasagna Rollup (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
-- Roasted Asparagus Cuts & Tips (Vegetarian)
+- Stuffed Shells (Vegetarian)
+- Pork Sausage Crumble
+- Primavera Fregola Sauce (Vegetarian)
 - Pasta Bar
 
 #### Chelsea Garden
-- Watermelon Slices (Vegetarian)
-- Blueberries (Vegetarian)
+- Orange Wedges (Vegetarian)
+- Strawberry Gelatin
 - Salad Bar
 
 #### Grain Central Station
@@ -707,45 +887,51 @@ Generated: 2026-11-30 20:42:28 EST
 - Deli Bar
 
 #### Devonshire Way
-- Browned Butter Blueberry Cobbler (Vegetarian)
-- Coconut Cream Pie (Vegetarian)
-- Snickerdoodle Cookie (Vegetarian)
+- Oreo Cookie Blondie Brownie (Vegetarian)
+- Dutch Apple Pie (Vegetarian)
+- Dalmation Cookie (Vegetarian)
 
 #### By Request
+- Italian Ice
 - Homefree Chocolate Chip Cookie (Vegetarian)
 - Homefree Chocolate Chip Brownie (Vegetarian)
+- Homefree Chocolate Chip Cookie (Vegetarian)
 - GF White Bread (Vegetarian)
 - GF Hamburger Bun (Vegetarian)
 - Vegetarian Burger (Vegetarian)
+- Vegan Shredded Mozzarella Cheese (Vegetarian)
 - Vanilla Soy Milk (Vegetarian)
+- Chocolate Soy Milk (Vegetarian)
 
 ### Late Lunch
 
 #### Halal
-- Halal Buffalo Lime Chicken Thighs
-- Roasted Sweet Whipped Potatoes (Vegetarian)
-- Cheddar Jalapeno Cornbread (Vegetarian)
-- Roasted Broccoli (Vegetarian)
+- Halal Shepherds Pie
+- Butternut Squash with Honey and Thyme (Vegetarian)
+- Sweet Yeasty Rolls (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Regent Grill
-- Breaded Pork Tenderloin
-- Caramelized Onions (Vegetarian)
-- Swiss Cheese (Vegetarian)
-- Black Jack Burger Sauce (Vegetarian)
-- Hamburger Bun (Vegetarian)
+- Hamburger
+- Burger Salmon
+- Curry Mayonnaise (Vegetarian)
+- Roasted Red Peppers (Vegetarian)
+- Cilantro (Vegetarian)
+- Guacamole Dip (Vegetarian)
+- Kaiser Bun  (Vegetarian)
 - Sandwich Toppers
-- Cheddar Jalapeno Potato Nugget (Vegetarian)
-- Creamy Coleslaw (Vegetarian)
+- Sweet Potato Wedge Fries (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Pasta Bar
-- Cheese Lasagna Rollup (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
-- Roasted Asparagus Cuts & Tips (Vegetarian)
+- Stuffed Shells (Vegetarian)
+- Pork Sausage Crumble
+- Primavera Fregola Sauce (Vegetarian)
 - Pasta Bar
 
 #### Chelsea Garden
-- Watermelon Slices (Vegetarian)
-- Blueberries (Vegetarian)
+- Orange Wedges (Vegetarian)
+- Strawberry Gelatin
 - Salad Bar
 
 #### Grain Central Station
@@ -757,9 +943,9 @@ Generated: 2026-11-30 20:42:28 EST
 - Deli Bar
 
 #### Devonshire Way
-- Browned Butter Blueberry Cobbler (Vegetarian)
-- Coconut Cream Pie (Vegetarian)
-- Snickerdoodle Cookie (Vegetarian)
+- Oreo Cookie Blondie Brownie (Vegetarian)
+- Dutch Apple Pie (Vegetarian)
+- Dalmation Cookie (Vegetarian)
 
 #### By Request
 - Italian Ice
@@ -775,45 +961,47 @@ Generated: 2026-11-30 20:42:28 EST
 ### Dinner
 
 #### SoHo International Market
-- Halal Stir Fry Beef & Broccoli
-- Jasmine Rice (Vegetarian)
-- Vegetable Spring Roll (Vegetarian)
-- Sweet Chili Sauce (Vegetarian)
-- Herb Focaccia Bread
-- Marinara Sauce
+- African Chicken Peanut Stew Halal
+- Long Grain Rice (Vegetarian)
+- Battered Fried Corn Nuggets (Vegetarian)
+- Whole Green Beans (Vegetarian)
+- Tortilla Chips (Vegetarian)
+- Beef Queso Dip Halal
 
 #### Halal
-- Halal Stir Fry Beef & Broccoli
-- Jasmine Rice (Vegetarian)
-- Vegetable Spring Roll (Vegetarian)
+- African Chicken Peanut Stew Halal
+- Long Grain Rice (Vegetarian)
+- Battered Fried Corn Nuggets (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Regent Grill
 - Hamburger
-- Breaded Pork Tenderloin
-- Caramelized Onions (Vegetarian)
-- Swiss Cheese (Vegetarian)
-- Black Jack Burger Sauce (Vegetarian)
-- Hamburger Bun (Vegetarian)
+- Burger Salmon
+- Curry Mayonnaise (Vegetarian)
+- Roasted Red Peppers (Vegetarian)
+- Cilantro (Vegetarian)
+- Guacamole Dip (Vegetarian)
+- Kaiser Bun  (Vegetarian)
 - Sandwich Toppers
-- Cheddar Jalapeno Potato Nugget (Vegetarian)
-- Creamy Coleslaw (Vegetarian)
+- Sweet Potato Wedge Fries (Vegetarian)
+- Whole Green Beans (Vegetarian)
 
 #### Portobello Road - Vegetarian
-- Cauliflower and Chickpeas with Pasta (Vegetarian)
-- Crispy Turmeric Chickpeas (Vegetarian)
-- Garlic and Herb Breadstick (Vegetarian)
-- Marinara Sauce (Vegetarian)
-- Grilled Broccoli and Mushrooms (Vegetarian)
+- Vegetarian Stromboli (Vegetarian)
+- Italian White Beans (Vegetarian)
+- Ranch Dip (Vegetarian)
+- Roasted Broccoli (Vegetarian)
+- Fresh Ranch Potato Chips
 
 #### Pasta Bar
-- Cheese Lasagna Rollup (Vegetarian)
-- GF Alfredo Sauce (Vegetarian)
-- Roasted Asparagus Cuts & Tips (Vegetarian)
+- Stuffed Shells (Vegetarian)
+- Pork Sausage Crumble
+- Primavera Fregola Sauce (Vegetarian)
 - Pasta Bar
 
 #### Chelsea Garden
-- Watermelon Slices (Vegetarian)
-- Blueberries (Vegetarian)
+- Orange Wedges (Vegetarian)
+- Strawberry Gelatin
 - Salad Bar
 
 #### Grain Central Station
@@ -825,9 +1013,9 @@ Generated: 2026-11-30 20:42:28 EST
 - Deli Bar
 
 #### Devonshire Way
-- Browned Butter Blueberry Cobbler (Vegetarian)
-- Coconut Cream Pie (Vegetarian)
-- Snickerdoodle Cookie (Vegetarian)
+- Oreo Cookie Blondie Brownie (Vegetarian)
+- Dutch Apple Pie (Vegetarian)
+- Dalmation Cookie (Vegetarian)
 
 #### By Request
 - Italian Ice
@@ -842,5 +1030,5 @@ Generated: 2026-11-30 20:42:28 EST
 
 # Summary
 
-Total items: 558
-Vegetarian items: 419
+Total items: 696
+Vegetarian items: 491

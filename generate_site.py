@@ -29,10 +29,14 @@ def get_json(url):
 
 def get_locations():
     data = get_json(f"{API_BASE}/locations/")
+
     return [
-        l
-        for l in data["Location"]
-        if l.get("Type") == "Dining Courts"
+        location
+        for location in data["Location"]
+        if location.get("Type") in {
+            "Dining Courts",
+            "Quick Bites",
+        }
     ]
 
 
@@ -68,6 +72,11 @@ def build_data():
         )
 
         if menu:
+            menu["_location_type"] = location.get(
+                "Type",
+                "Unknown"
+            )
+
             menus[location_name] = menu
 
     return menus
@@ -188,6 +197,12 @@ def generate_html(menus):
 
         body.append(
             f"<h2>{esc(location_name)}</h2>"
+        )
+
+        body.append(
+            f"<p><strong>Type:</strong> "
+            f"{esc(menu.get('_location_type', 'Unknown'))}"
+            f"</p>"
         )
 
         body.append(
